@@ -1,18 +1,70 @@
-# 💫 About Me:
-# Hi, I'm Ananya Dutta 👋<br><br>### Aspiring AI Engineer | CSE Undergraduate | Problem Solver<br><br>I'm a Computer Science and Engineering undergraduate at **Brainware University**, specializing in **Artificial Intelligence and Machine Learning**.<br><br>I'm passionate about technology, problem-solving, and building practical solutions through code. I enjoy exploring AI/ML, strengthening my Data Structures and Algorithms skills, and developing applications that solve real-world problems.<br><br>---<br><br>### 👩‍💻 About Me<br><br>- 🎓 B.Tech in CSE (AI & ML) — Brainware University.<br>- 💡 Interested in Artificial Intelligence, Machine Learning, and Software Development.<br>- 🧠 Strong foundation in Data Structures and Algorithms using C++.<br>- 💻 Experienced with Python, C++, SQL, and web development fundamentals.<br>- 🚀 Participated in multiple hackathons, including Smart India Hackathon.<br>- 🌱 Continuously learning and improving my technical skills.<br>- 🎯 Goal: To become an AI Engineer and build impactful intelligent solutions.<br><br>---<br><br>### 🛠️ Technical Skills<br><br>| Category | Technologies |<br>|---|---|<br>| Programming Languages | C, C++, Python, SQL |<br>| Web Development | HTML, CSS, Flask |<br>| Database | MySQL, SQLite |<br>| Desktop Development | Tkinter |<br>| Core CS | DSA, DBMS, OOP |<br>| Tools | Git, GitHub, VS Code |<br><br>---<br><br>### 🚀 Projects<br><br>- **StudyTrack** – A student productivity application to track study sessions, daily goals, and learning progress.<br>- **Axiom** – An AI-powered interactive application designed to simplify complex concepts.<br>- **CropDoc AI** – An AI-based agricultural solution for detecting potato leaf diseases.<br>- **MemoryVault AI** – An AI-powered memory management and assistance concept.<br>- **Corporate Payroll Tax Estimator** – A Python-based desktop application for estimating salary and tax calculations.<br><br>---<br><br>### 🏆 Hackathons & Activities<br><br>- Smart India Hackathon (SIH)<br>- Nexathon — Brainware University<br>- Arduino UNO Hackathon<br>- Brainware AI Hackathon 2026<br><br>---<br><br>### 📊 GitHub Stats<br><br>![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ananyadutta-tech&show_icons=true&theme=tokyonight)<br><br>![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ananyadutta-tech&layout=compact&theme=tokyonight)<br><br>---<br><br>### 🤝 Let's Connect<br><br>- **LinkedIn:** https://www.linkedin.com/in/ananya-dutta-5942b8423/<br>- **GitHub:** https://github.com/ananyadutta-tech<br>- **Email:** ananyadutta80001@gmail.com<br><br>---<br><br>*"Learning, building, and evolving — one line of code at a time."*
+### Hi, I'm Ananya Dutta 👋
 
+Every big idea starts with one small line of code. I'm a second-year B.Tech CSE (AI & ML) student at **Brainware University**, Kolkata, turning curiosity into working projects in AI, computer vision and web development. I'm still learning, still building and getting better with every attempt. If you're on a similar journey, start today, stay consistent, and let your work speak. Scroll down to know me better! 🚀
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ananyadutta2426/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ananya-dutta-5942b8423/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/Beautiful-Look-4251/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/33370701/ananya-dutta) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/ananxxa) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@StarvexYona-y3i) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ananyadutta80001@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ananyadutta-tech&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ananyadutta-tech&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ananyadutta-tech&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://ananyasite.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/ananya-dutta-5942b8423/) · [GitHub](https://github.com/ananyadutta-tech) · [Email](mailto:ananyadutta80001@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=ananyadutta-tech&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👩‍💻 About Me
+
+| | |
+|---|---|
+| 🎓 Education | B.Tech CSE (AI & ML), Brainware University (Class of 2029) |
+| 💡 Interests | AI, Machine Learning, DSA, Full-Stack Development |
+| 🧠 Strength | 4 years of coding in C++ |
+| 🌱 Exploring | TypeScript, Next.js, FastAPI, RAG |
+| 🎯 Goal | To become an AI Engineer who solves real-world problems |
+
+---
+
+### 📂 My Repositories
+
+| Repository | In short |
+|---|---|
+| [Axiom](https://github.com/ananyadutta-tech/Axiom) | Local-first interactive lab for learning core engineering subjects |
+| [StudyTracker](https://github.com/ananyadutta-tech/studytracker) | Flask app to track subjects, study hours, goals and streaks |
+| [Payroll Tax Estimator](https://github.com/ananyadutta-tech/corporate-payroll-tax-estimator) | Python Tkinter app to estimate tax and net salary |
+| [MemoryVault AI](https://github.com/ananyadutta-tech/memoryvault-ai) | Team project (fork): AI memory care. My role: Full-Stack Developer & Caregiver Module Lead |
+| [DSA](https://github.com/ananyadutta-tech/DSA) | My data structures and algorithms solutions |
+| [Ananyasite](https://github.com/ananyadutta-tech/ananyasite) | Source code of my portfolio website |
+| [Profile README](https://github.com/ananyadutta-tech/ananyadutta-tech) | The page you're reading |
+
+---
+
+### 🛠️ Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Languages | C, C++, Python, SQL, JavaScript, TypeScript |
+| Web | HTML, CSS, React, Tailwind CSS, Flask |
+| AI & Vision | Machine Learning, MobileNetV2, Gemini API |
+| Database | MySQL, SQLite |
+| Tools & Hardware | Git, GitHub, VS Code, Arduino UNO Q |
+
+---
+
+### 🏆 Hackathons
+
+| Event | What I worked on |
+|---|---|
+| Smart India Hackathon 2026 | A-NOVA, an AI assistant for BIS standards (Team Quantum Crew) |
+| Arduino Edge AI Hackathon 2026 | CropDoc AI, potato leaf disease detection |
+| Nexathon | Brainware University hackathon |
+| Brainware AI Hackathon 2026 | Participant |
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=ananyadutta-tech&theme=dark)
+![Streak](https://streak-stats.demolab.com/?user=ananyadutta-tech&theme=dark)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=ananyadutta-tech&theme=dark&layout=compact)
+
+---
+
+### 🤝 Let's Connect
+
+[Instagram](https://www.instagram.com/ananyadutta2426/) · [X](https://x.com/ananxxa) · [YouTube](https://www.youtube.com/@StarvexYona-y3i) · [Reddit](https://www.reddit.com/user/Beautiful-Look-4251/) · [Stack Overflow](https://stackoverflow.com/users/33370701/ananya-dutta)
+
+*Learning, building and evolving, one line of code at a time.*
